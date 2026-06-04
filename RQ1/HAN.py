@@ -11,7 +11,7 @@ from torch_geometric.loader import LinkNeighborLoader
 import numpy as np
 from sklearn.metrics import precision_score, recall_score, f1_score
 
-class HAN(nn.Module):
+class HAN(nn.Module):#测试用
     def __init__(self, in_channels, hidden_channels, metadata):
         super(HAN, self).__init__()
         self.conv = HANConv(in_channels, hidden_channels, metadata, heads=8)
